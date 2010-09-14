@@ -10,7 +10,7 @@ here I will put my mods to their slackbuilds to run on slackware-current (first 
 
 if you just want to see the modified code for interested packages (only a few are optional updates) just select the branch from main menu (or from "branch list":http://github.com/Ponce/slackbuilds/branches) and then click on the commits ids on the right to visualize the patches.
 
-"this":http://wiki.github.com/Ponce/SBo-git/sbopkg-queue-used is the sbopkg queue i use for building my packages.
+"this":http://wiki.github.com/Ponce/slackbuilds/sbopkg-queue-used is the sbopkg queue i use for building my packages and
 
 I'll gladly accept contributions, but remember you can fork the slackbuilds.org git repository yourself if you like to have your private branches ;)
 
