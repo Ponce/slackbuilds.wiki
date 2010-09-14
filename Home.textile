@@ -1,1 +1,5 @@
-Welcome to the slackbuilds wiki!
+"Robby Workman's announce":http://lists.slackbuilds.org/pipermail/slackbuilds-users/2010-May/005627.html
+
+this is a fork of master branch from slackbuilds.org git repository.
+
+here I will put my mods to their slackbuilds to run on slackware-current (first I will manage to make them run on 13.1 :D ).
