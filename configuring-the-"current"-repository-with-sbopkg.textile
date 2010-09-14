@@ -1,0 +1,11 @@
+you can use the "current" branch of this repository in sbopkg by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
+
+pre. # Repo Branch Description Tag Tool Link CheckGPG
+SBo-git current "Unofficial repository for -current" _custom git git://github.com/Ponce/slackbuilds.git@current ""
+
+Then, within sbopkg, you should go to the Utilities menu and use the Repository option to select the SBo-git repository.
+You can then go back to the main menu and select the Sync option as usual.
+
+if you find any problems syncing, just remove/rename the /var/lib/sbopkg/SBo-git folder and resync.
+
+(tnx to 55020 for the "setup instructions":http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079 )
