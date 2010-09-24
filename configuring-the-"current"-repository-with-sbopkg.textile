@@ -7,6 +7,7 @@ Then, within sbopkg, you should go to the Utilities menu and use the Repository 
 You can then go back to the main menu and select the Sync option as usual.
 
 if you find any problems syncing, just
+
 pre. rm -fR /var/lib/sbopkg/SBo-git
 sbopkg -r
 
