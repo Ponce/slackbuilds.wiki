@@ -1,4 +1,4 @@
-you can use the "current" branch of this repository in sbopkg by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
+you can use the "current" branch of this repository in "sbopkg":http://www.sbopkg.org by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
 
 pre. # Repo Branch Description Tag Tool Link CheckGPG
 SBo-git current "Unofficial repository for -current" _custom git git://github.com/Ponce/slackbuilds.git@current ""
