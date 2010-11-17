@@ -7,7 +7,10 @@ Then, within sbopkg, you should go to the Utilities menu and use the Repository 
 You can then go back to the main menu and select the Sync option as usual.
 
 For CLI users, you can edit the REPO_BRANCH and REPO_NAME in /etc/sbopkg/sbopkg.conf and run sbopkg with the '-r' (rsync) flag.
-For temporary usage, 'sbopkg -V SBo-git/current -r' would do.
+For temporary usage
+pre.  sbopkg -V SBo-git/current -r
+
+would do.
 
 if you find any problems syncing (the -current branch gets deleted and re-created on every global merge), just
 
