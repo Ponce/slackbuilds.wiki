@@ -2,13 +2,13 @@
 
 this is a unofficial fork of master branch from "slackbuilds.org git repository":http://slackbuilds.org/gitweb/?p=slackbuilds.git;a=summary.
 
-here I will put my mods to their slackbuilds to run on slackware-current (first I will manage to make them run on 13.1 :D ) with "sbopkg":http://www.sbopkg.org.
+here I will put my unofficial mods to their slackbuilds to run on slackware-current with "sbopkg":http://www.sbopkg.org.
 
 - master branch will follow slackbuilds.org repository;
 - on current branch will be merged in one commit the modified buildscripts (you can see them in "branches") I use for my current installations;
 - current-with-date tags will be used to indicate a release that can be synced/downloaded as tarball.
 
-if you just want to see the modified code for interested packages (only a few are optional updates) just select the branch from main menu (or from "branch list":http://github.com/Ponce/slackbuilds/branches) and then click on the commits ids on the right to visualize the patches.
+if you just want to see the modified code for interested packages (some are optional updates) just select the branch from main menu (or from "branch list":http://github.com/Ponce/slackbuilds/branches) and then click on the commits ids on the right to visualize the patches.
 
 "this":http://wiki.github.com/Ponce/slackbuilds/sbopkg-queue-used is the sbopkg queue i use for building my packages (follow "this guide":http://wiki.github.com/Ponce/slackbuilds/configuring-the-current-repository-with-sbopkg to setup this repository in sbopkg).
 
