@@ -229,6 +229,7 @@ SDL_perl
 graphviz
 cairomm
 pangomm
+atkmm
 gtkmm
 libglademm
 gsmartcontrol
