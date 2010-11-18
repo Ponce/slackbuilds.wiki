@@ -6,7 +6,7 @@ SBo-git current "Unofficial repository for -current" _custom git git://github.co
 Then, within sbopkg, you should go to the Utilities menu and use the Repository option to select the SBo-git repository.
 You can then go back to the main menu and select the Sync option as usual.
 
-For CLI users, you can edit the REPO_BRANCH and REPO_NAME in /etc/sbopkg/sbopkg.conf and run sbopkg with the '-r' (rsync) flag.
+For CLI users, you can edit the REPO_BRANCH and REPO_NAME in /etc/sbopkg/sbopkg.conf and run sbopkg with the '-r' (remote sync) flag.
 For temporary usage
 
 pre.  sbopkg -V SBo-git/current -r
