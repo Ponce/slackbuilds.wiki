@@ -2,11 +2,6 @@ libatasmart
 sg3_utils
 udisks
 upower
-gnome-mime-data
-ORBit2
-GConf
-libbonobo
-gnome-vfs
 leafpad
 xarchiver | BEND_ME_OVER=kthxbai
 openbox
@@ -32,6 +27,9 @@ lxshortcut
 lxinput
 lxmusic
 lxdm
+perl-html-tagset
+perl-html-parser
+libwww-perl
 perl-Compress-Raw-Zlib
 perl-IO-Compress-Base
 perl-IO-Compress-Zlib
@@ -52,6 +50,27 @@ perl-DateTime
 perl-DateTime-Format-Strptime
 perl-DateTime-Format-Builder
 perl-DateTime-Format-ISO8601
+perl-Net-LibIDN
+Net-SSLeay
+perl-IO-Socket-SSL
+perl-Net-SMTP-SSL
+perl-Net-UPnP
+gnome-mime-data
+ORBit2
+GConf
+libbonobo
+gnome-vfs
+rarian
+tunctl
+sound-theme-freedesktop
+libcanberra
+libgnome
+urlgrabber
+gtk-vnc
+libvirt
+virtinst
+gnome-python
+virt-manager
 libmusicbrainz
 libmusicbrainz3
 libunicap
@@ -220,7 +239,7 @@ glibmm
 libxml++
 gnokii
 zenity
-pcsc-lite
+pcsc-lite | HALD=0
 tls
 transmission
 mldonkey
@@ -240,11 +259,12 @@ freepats
 isomaster
 TiMidity++
 squid
-webkit
+webkitgtk
 xmltv_prereq
 xmltv
 lirc
 inkscape
+MySQL-python
 mythtv
 assaultcube
 plib
@@ -302,6 +322,7 @@ dvgrab
 mlt
 kdenlive
 ffmpegthumbnailer
+exif
 2ManDVD
 portmidi
 mixxx
@@ -312,3 +333,4 @@ wv
 abiword
 liblinebreak
 fbreader
+arora
