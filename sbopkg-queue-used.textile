@@ -7,7 +7,7 @@ xarchiver | BEND_ME_OVER=kthxbai
 openbox
 xmms2
 gpicview
-lxappearance
+lxappearance-new
 lxappearance-obconf
 lxde-common
 lxrandr
@@ -99,7 +99,6 @@ stella
 sylpheed
 portaudio
 trrntzip
-libsndfile
 celt
 jack-audio-connection-kit
 twolame
@@ -144,7 +143,6 @@ cabextract
 cryptopp
 ctorrent
 darkstat
-ddrescue
 dia
 dirac
 libmp4v2
@@ -287,7 +285,7 @@ SDL_Pango
 frozen-bubble
 vectoroids
 torcs
-wormux
+warmux
 libiec61883
 kino | QUICKTIME=yes
 k9copy
