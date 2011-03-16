@@ -192,7 +192,6 @@ imlib2
 conky
 mygpoclient
 gpodder
-grsync
 gsl
 gtkglarea
 gtkglext
