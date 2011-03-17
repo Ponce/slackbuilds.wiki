@@ -58,6 +58,9 @@ perl-Net-UPnP
 gnome-mime-data
 ORBit2
 GConf
+libtasn1
+gnome-keyring
+gnomint
 libbonobo
 gnome-vfs
 rarian
