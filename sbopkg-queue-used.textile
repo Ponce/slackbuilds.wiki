@@ -7,7 +7,7 @@ xarchiver | BEND_ME_OVER=kthxbai
 openbox
 xmms2
 gpicview
-lxappearance-new
+lxappearance
 lxappearance-obconf
 lxde-common
 lxrandr
@@ -21,8 +21,9 @@ lxtask
 lxpolkit
 lxsession
 lxsession-edit
-libfm-new
-pcmanfm-new
+gvfs
+libfm
+pcmanfm
 lxshortcut
 lxinput
 lxmusic
@@ -51,25 +52,20 @@ Net-SSLeay
 perl-IO-Socket-SSL
 perl-Net-SMTP-SSL
 perl-Net-UPnP
-gnome-mime-data
-ORBit2
-GConf
 libtasn1
+libgnome-keyring
 gnome-keyring
 gnomint
-libbonobo
-gnome-vfs
 rarian
 tunctl
-sound-theme-freedesktop
-libcanberra
-libgnome
+pycurl
 urlgrabber
 gtk-vnc
-libvirt
+qemu-kvm | BUILD_ARCH=x86_64 KVMGROUP=users
+libvirt | VIRTGROUP=users
 virtinst
-gnome-python
-virt-manager
+sound-theme-freedesktop
+libcanberra
 libmusicbrainz
 libmusicbrainz3
 libunicap
@@ -159,7 +155,9 @@ libdvdcss
 libdvdnav
 libebml
 libmpeg2
-libmpcdec
+libcuefile
+libreplaygain
+musepack-tools
 libnet
 libsoup
 swfdec
@@ -179,7 +177,7 @@ opencore-amr
 lame
 libvpx
 rtmpdump
-ffmpeg | DC1394=yes DIRAC=yes JP2=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes FAAD=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes
+ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes
 gst-ffmpeg
 libquicktime
 transcode | LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -191,12 +189,12 @@ imlib2
 conky
 mygpoclient
 gpodder
+grsync
 gsl
 gtkglarea
 gtkglext
 lablgtk
 ladspa_sdk
-libast
 foremost
 OpenAL
 wxPython
@@ -232,6 +230,7 @@ enlightenment
 eyeD3
 fontforge
 glibmm
+mm-common
 libxml++
 gnokii
 zenity
@@ -249,19 +248,15 @@ gtkmm
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
-audacity | SOUNDTOUCH=yes TWOLAME=yes
+audacity | SOUNDTOUCH=yes TWOLAME=yes FFMPEG=yes
 avidemux
 freepats
 isomaster
 TiMidity++
 squid
 webkitgtk
-xmltv_prereq
-xmltv
-lirc
 inkscape
 MySQL-python
-mythtv
 assaultcube
 plib
 freealut
@@ -288,8 +283,6 @@ libiec61883
 kino | QUICKTIME=yes
 k9copy
 LiVES
-mythplugins
-myththemes
 bzflag
 libglpng
 ftgl
@@ -330,3 +323,7 @@ abiword
 liblinebreak
 fbreader
 arora
+ORBit2
+GConf
+gnome-python
+virt-manager
