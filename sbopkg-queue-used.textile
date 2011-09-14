@@ -55,7 +55,6 @@ perl-Net-UPnP
 libtasn1
 libgnome-keyring
 gnome-keyring
-gnomint
 rarian
 tunctl
 pycurl
@@ -177,6 +176,8 @@ opencore-amr
 lame
 libvpx
 rtmpdump
+opencv
+frei0r
 ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes
 gst-ffmpeg
 libquicktime
@@ -210,9 +211,7 @@ aMule
 cmus
 gst-plugins-bad
 gst-plugins-ugly
-opencv
 libnice
-frei0r
 gst-python
 farsight2
 libgnomecanvas
@@ -327,3 +326,4 @@ ORBit2
 GConf
 gnome-python
 virt-manager
+gnomint
