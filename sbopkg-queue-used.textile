@@ -329,7 +329,6 @@ wv
 abiword
 liblinebreak
 fbreader
-arora
 rekonq
 gsm
 gstreamermm
