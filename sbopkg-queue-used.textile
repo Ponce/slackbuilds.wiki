@@ -28,6 +28,9 @@ lxshortcut
 lxinput
 lxmusic
 lxdm
+vala
+libgee
+gksu-polkit
 perl-html-tagset
 perl-html-parser
 libwww-perl
@@ -57,14 +60,17 @@ libgnome-keyring
 gnome-keyring
 rarian
 tunctl
+sound-theme-freedesktop
+libcanberra
 pycurl
 urlgrabber
 gtk-vnc
 qemu-kvm | BUILD_ARCH=x86_64 KVMGROUP=users
 libvirt | VIRTGROUP=users
 virtinst
-sound-theme-freedesktop
-libcanberra
+aacgain
+mp3gain
+vorbisgain
 libmusicbrainz
 libmusicbrainz3
 libunicap
@@ -178,7 +184,8 @@ libvpx
 rtmpdump
 opencv
 frei0r
-ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes
+libvdpau
+ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes VDPAU=yes CELT=yes OPENCV=yes
 gst-ffmpeg
 libquicktime
 transcode | LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -308,6 +315,7 @@ quesoglc
 warzone2100
 dvgrab
 mlt
+qjson
 kdenlive
 ffmpegthumbnailer
 exif
@@ -322,6 +330,10 @@ abiword
 liblinebreak
 fbreader
 arora
+rekonq
+gsm
+gstreamermm
+subtitleeditor
 ORBit2
 GConf
 gnome-python
