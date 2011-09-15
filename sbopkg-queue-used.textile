@@ -288,7 +288,6 @@ torcs
 warmux
 libiec61883
 kino | QUICKTIME=yes
-k9copy
 LiVES
 bzflag
 libglpng
