@@ -164,6 +164,7 @@ libcuefile
 libreplaygain
 musepack-tools
 libnet
+glib-networking
 libsoup
 swfdec
 libsigc++
