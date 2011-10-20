@@ -65,7 +65,7 @@ libcanberra
 pycurl
 urlgrabber
 gtk-vnc
-qemu-kvm | BUILD_ARCH=x86_64 KVMGROUP=users
+qemu-kvm | KVMGROUP=users
 libvirt | VIRTGROUP=users
 virtinst
 aacgain
