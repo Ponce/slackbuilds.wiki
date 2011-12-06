@@ -15,6 +15,7 @@ would do.
 the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
 
 `rm -fR /var/lib/sbopkg/SBo-git
+
 sbopkg -r`
 
 The following part is obsoleted by above (but kept for historical reasons ;) )
