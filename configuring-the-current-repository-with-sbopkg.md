@@ -3,6 +3,7 @@ Thanks to slakmagik, since march 2011, this git repository is included in the de
 you can use it on current setting this two variables in /etc/sbopkg/sbopkg.conf
 
 `REPO_BRANCH=${REPO_BRANCH:-current}`
+
 `REPO_NAME=${REPO_NAME:-SBo-git}`
 
 then run sbopkg with the '-r' (remote sync) flag.
@@ -15,6 +16,7 @@ would do.
 the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
 
 `rm -fR /var/lib/sbopkg/SBo-git`
+
 `sbopkg -r`
 
 The following part is obsoleted by above (but kept for historical reasons ;) )
@@ -24,6 +26,7 @@ The following part is obsoleted by above (but kept for historical reasons ;) )
 you can use the "current" branch of this repository in "sbopkg":http://www.sbopkg.org by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
 
 `# Repo Branch Description Tag Tool Link CheckGPG`
+
 `SBo-git current "Unofficial repository for -current" _custom git git://github.com/Ponce/slackbuilds.git@current ""`
 
 Then, within sbopkg, you should go to the Utilities menu and use the Repository option to select the SBo-git repository.
@@ -39,6 +42,7 @@ would do.
 the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
 
 `rm -fR /var/lib/sbopkg/SBo-git`
+
 `sbopkg -r`
 
 (tnx to 55020 for the "setup instructions":http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079 and to slakmagik for the cli hints )
