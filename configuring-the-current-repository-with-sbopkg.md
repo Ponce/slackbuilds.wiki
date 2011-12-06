@@ -1,4 +1,4 @@
-Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set \o/
+Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set `\o/`
 
 you can use it on current setting this two variables in /etc/sbopkg/sbopkg.conf
 
