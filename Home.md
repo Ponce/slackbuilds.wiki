@@ -1,17 +1,17 @@
-"Robby Workman's announce":http://lists.slackbuilds.org/pipermail/slackbuilds-users/2010-May/005627.html
+[Robby Workman's announce](http://lists.slackbuilds.org/pipermail/slackbuilds-users/2010-May/005627.html)
 
-this is a unofficial fork of master branch from "slackbuilds.org git repository":http://slackbuilds.org/gitweb/?p=slackbuilds.git;a=summary.
+this is a unofficial fork of master branch from [slackbuilds.org git repository](http://slackbuilds.org/cgit/slackbuilds/).
 
-here I will put my unofficial mods to their slackbuilds to run on slackware-current with "sbopkg":http://www.sbopkg.org.
+here I will put my unofficial mods to their slackbuilds to run on slackware-current with [sbopkg](http://www.sbopkg.org).
 
 - master branch will follow slackbuilds.org repository;
 - on every update of the original master branch, I'll rebase the other branches (you can see them in "branches") on it;
 - on current branch will be merged in one commit the modified build-scripts I use for my current installations (all the other branches);
 - current-with-date tags will be used to indicate a release that can be synced/downloaded as tarball.
 
-if you just want to see the modified code for interested packages (some are optional updates) just select the branch from main menu (or from "branch list":http://github.com/Ponce/slackbuilds/branches) and then click on the commits ids on the right to visualize the patches.
+if you just want to see the modified code for interested packages (some are optional updates) just select the branch from main menu (or from [branch list](http://github.com/Ponce/slackbuilds/branches)) and then click on the commits ids on the right to visualize the patches.
 
-"this":http://wiki.github.com/Ponce/slackbuilds/sbopkg-queue-used is the sbopkg queue i use for building my packages (follow "this hints":http://wiki.github.com/Ponce/slackbuilds/configuring-the-current-repository-with-sbopkg to setup this repository in sbopkg).
+[this](http://wiki.github.com/Ponce/slackbuilds/sbopkg-queue-used) is the sbopkg queue i use for building my packages (follow [these hints](http://wiki.github.com/Ponce/slackbuilds/configuring-the-current-repository-with-sbopkg) to setup this repository in sbopkg).
 
 I'll gladly accept contributions: remember you can fork the slackbuilds.org git repository yourself (you can use this master, I'll try to keep it in sync) if you like to have your private branches ;)
 
