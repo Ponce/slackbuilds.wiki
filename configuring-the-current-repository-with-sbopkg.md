@@ -1,8 +1,20 @@
 Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set \o/
 you can use it on current setting this two variables in /etc/sbopkg/sbopkg.conf
 
-REPO_BRANCH=${REPO_BRANCH:-current}
+pre. REPO_BRANCH=${REPO_BRANCH:-current}
 REPO_NAME=${REPO_NAME:-SBo-git}
+
+then run sbopkg with the '-r' (remote sync) flag.
+For temporary usage
+
+pre.  sbopkg -V SBo-git/current -r
+
+would do.
+
+the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
+
+pre. rm -fR /var/lib/sbopkg/SBo-git
+sbopkg -r
 
 The following part is obsoleted by above (but kept for historical reasons ;) )
 
