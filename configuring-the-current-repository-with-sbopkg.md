@@ -1,3 +1,13 @@
+Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set \o/
+you can use it on current setting this two variables in /etc/sbopkg/sbopkg.conf
+
+REPO_BRANCH=${REPO_BRANCH:-current}
+REPO_NAME=${REPO_NAME:-SBo-git}
+
+The following part is obsoleted by above (but kept for historical reasons ;) )
+
+- - - -
+
 you can use the "current" branch of this repository in "sbopkg":http://www.sbopkg.org by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
 
 pre. # Repo Branch Description Tag Tool Link CheckGPG
