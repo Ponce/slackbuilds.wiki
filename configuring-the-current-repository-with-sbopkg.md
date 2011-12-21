@@ -11,6 +11,8 @@ For temporary usage
 
 `sbopkg -V SBo-git/current -r`
 
+`sbopkg -V SBo-git/current -i my_package_or_queue`
+
 would do.
 
 the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
