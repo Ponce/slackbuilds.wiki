@@ -1,3 +1,5 @@
+ORBit2
+GConf
 libatasmart
 sg3_utils
 udisks
@@ -65,9 +67,18 @@ libcanberra
 pycurl
 urlgrabber
 gtk-vnc
-qemu-kvm | KVMGROUP=users
-libvirt | VIRTGROUP=users
+pice-protocol
+celt051
+spice
+spice-gtk | VALA=yes
+qemu-kvm | KVMGROUP=users SPICE=yes
+rpcnis-headers
+libtirpc
+libvirt | VIRTGROUP=users TIRPC=yes
 virtinst
+gnome-python
+virt-manager
+gnomint
 aacgain
 mp3gain
 vorbisgain
@@ -334,8 +345,3 @@ rekonq
 gsm
 gstreamermm
 subtitleeditor
-ORBit2
-GConf
-gnome-python
-virt-manager
-gnomint
