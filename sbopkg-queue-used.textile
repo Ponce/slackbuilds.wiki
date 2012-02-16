@@ -33,8 +33,34 @@ lxdm
 vala
 libgee
 gksu-polkit
+razorqt
+qlipper
+qtermwidget
+qterminal
+juffed
+qxkb
+qstardict
+qastools
+ptbatterysystemtray
+screengrab
+qps
+andromeda
+rss-guard
+qupzilla
+qutim
 perl-html-tagset
 perl-html-parser
+perl-encode-locale
+perl-uri-escape
+perl-http-date
+perl-lwp-mediatypes
+perl-http-message
+perl-http-cookies
+perl-http-daemon
+perl-file-listing
+perl-http-negotiate
+perl-net-http
+perl-www-robotrules
 libwww-perl
 perl-Archive-Zip
 perl-XML-XPath
@@ -47,7 +73,26 @@ perl-Params-Validate
 perl-DateTime-Locale
 perl-Test-Exception
 perl-Sub-Uplevel
+perl-Params-Util
+perl-Test-Pod
+perl-Devel-Symdump
+perl-Pod-Coverage
+perl-Test-Pod-Coverage
+perl-Sub-Install
+perl-Data-OptList
+perl-Params-Classify
+perl-Module-Runtime
+perl-Try-Tiny
+perl-Test-Fatal
+perl-Sub-Exporter
+perl-Dist-CheckConflicts
+perl-Test-Requires
+perl-Package-DeprecationManager
+perl-Package-Stash-XS
+perl-Package-Stash
+perl-Class-Load
 perl-DateTime-TimeZone
+perl-Math-Round
 perl-DateTime
 perl-DateTime-Format-Strptime
 perl-DateTime-Format-Builder
@@ -67,14 +112,12 @@ libcanberra
 pycurl
 urlgrabber
 gtk-vnc
-pice-protocol
 celt051
+spice-protocol
 spice
 spice-gtk | VALA=yes
-qemu-kvm | KVMGROUP=users SPICE=yes
-rpcnis-headers
-libtirpc
-libvirt | VIRTGROUP=users TIRPC=yes
+qemu | KVM=yes KVMGROUP=users SPICE=yes
+libvirt | VIRTGROUP=users
 virtinst
 gnome-python
 virt-manager
@@ -142,7 +185,6 @@ perl-File-Slurp
 help2man
 feedparser
 hping3
-htop
 iftop
 js
 hylafax
@@ -272,7 +314,6 @@ freepats
 isomaster
 TiMidity++
 squid
-perl-switch
 webkitgtk
 inkscape
 MySQL-python
@@ -284,6 +325,7 @@ ggz-base-libs
 libtorrent
 libtorrent-rasterbar
 pyxdg
+catfish
 python2-chardet
 MarkupSafe
 Mako
@@ -300,6 +342,7 @@ torcs
 warmux
 libiec61883
 kino | QUICKTIME=yes
+k9copy
 LiVES
 bzflag
 libglpng
@@ -313,12 +356,14 @@ jzintv
 ltris
 loemu
 lbreakout2
-neverball
 micropolis
 mednafen
 physfs
+neverball
 fluidsynth
 libgsasl
+tinyxml
+libircclient
 pokerth
 scummvm
 supertux
@@ -345,3 +390,9 @@ rekonq
 gsm
 gstreamermm
 subtitleeditor
+libunique
+libssh
+midori
+arora
+freerdp
+remmina
