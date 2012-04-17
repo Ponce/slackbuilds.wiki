@@ -41,10 +41,4 @@ For temporary usage
 
 would do.
 
-the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
-
-`rm -fR /var/lib/sbopkg/SBo-git`
-
-`sbopkg -r`
-
 (tnx to 55020 for the "setup instructions":http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079 and to slakmagik for the cli hints )
