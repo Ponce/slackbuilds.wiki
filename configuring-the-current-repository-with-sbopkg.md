@@ -25,7 +25,7 @@ The following part is obsoleted by above (but kept for historical reasons ;) )
 
 - - - -
 
-you can use the "current" branch of this repository in "sbopkg":http://www.sbopkg.org by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
+you can use the "current" branch of this repository in [sbopkg](http://www.sbopkg.org) by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
 
 `# Repo Branch Description Tag Tool Link CheckGPG`
 
@@ -41,4 +41,4 @@ For temporary usage
 
 would do.
 
-(tnx to 55020 for the "setup instructions":http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079 and to slakmagik for the cli hints )
+(tnx to 55020 for the [setup instructions](http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079) and to slakmagik for the cli hints )
