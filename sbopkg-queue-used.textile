@@ -1,9 +1,5 @@
 ORBit2
 GConf
-libatasmart
-sg3_utils
-udisks
-upower
 leafpad
 xarchiver | BEND_ME_OVER=kthxbai
 openbox
