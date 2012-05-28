@@ -1,3 +1,9 @@
+dmenu
+libevent
+libev
+tmux
+yajl
+i3
 ORBit2
 GConf
 leafpad
@@ -20,13 +26,13 @@ lxpolkit
 lxsession
 lxsession-edit
 gvfs
+vala
 libfm
 pcmanfm
 lxshortcut
 lxinput
 lxmusic
 lxdm
-vala
 libgee
 gksu-polkit
 razorqt
@@ -44,6 +50,7 @@ andromeda
 rss-guard
 qupzilla
 qutim
+photo
 perl-html-tagset
 perl-html-parser
 perl-encode-locale
@@ -112,7 +119,7 @@ celt051
 spice-protocol
 spice
 spice-gtk | VALA=yes
-qemu | KVM=yes KVMGROUP=users SPICE=yes
+qemu-kvm | SPICE=yes
 libvirt | VIRTGROUP=users
 virtinst
 gnome-python
@@ -139,7 +146,6 @@ ocaml
 icu4c
 lua
 tolua++
-libevent
 cppunit
 podofo
 soundtouch
@@ -182,8 +188,8 @@ help2man
 feedparser
 hping3
 iftop
-js
-hylafax
+nspr
+js185
 aften
 bchunk
 allegro
@@ -235,7 +241,7 @@ rtmpdump
 opencv
 frei0r
 libvdpau
-ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes VDPAU=yes CELT=yes OPENCV=yes
+ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes VDPAU=yes CELT=yes
 gst-ffmpeg
 libquicktime
 transcode | LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -337,7 +343,6 @@ vectoroids
 torcs
 warmux
 libiec61883
-kino | QUICKTIME=yes
 k9copy
 LiVES
 bzflag
@@ -370,6 +375,7 @@ dvgrab
 mlt
 qjson
 kdenlive
+kino
 ffmpegthumbnailer
 exif
 2ManDVD
@@ -387,7 +393,6 @@ gsm
 gstreamermm
 subtitleeditor
 libunique
-libssh
 midori
 arora
 freerdp
