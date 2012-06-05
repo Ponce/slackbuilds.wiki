@@ -119,7 +119,7 @@ celt051
 spice-protocol
 spice
 spice-gtk | VALA=yes
-qemu-kvm | SPICE=yes
+qemu-kvm
 libvirt | VIRTGROUP=users
 virtinst
 gnome-python
