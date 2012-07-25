@@ -4,8 +4,6 @@ libev
 tmux
 yajl
 i3
-ORBit2
-GConf
 leafpad
 xarchiver | BEND_ME_OVER=kthxbai
 openbox
@@ -25,7 +23,6 @@ lxtask
 lxpolkit
 lxsession
 lxsession-edit
-gvfs
 vala
 libfm
 pcmanfm
@@ -105,13 +102,8 @@ Net-SSLeay
 perl-IO-Socket-SSL
 perl-Net-SMTP-SSL
 perl-Net-UPnP
-libtasn1
-libgnome-keyring
-gnome-keyring
 rarian
 tunctl
-sound-theme-freedesktop
-libcanberra
 pycurl
 urlgrabber
 gtk-vnc
@@ -119,7 +111,7 @@ celt051
 spice-protocol
 spice
 spice-gtk | VALA=yes
-qemu-kvm
+qemu-kvm | SPICE=yes
 libvirt | VIRTGROUP=users
 virtinst
 gnome-python
@@ -187,9 +179,7 @@ perl-File-Slurp
 help2man
 feedparser
 hping3
-iftop
 nspr
-js185
 aften
 bchunk
 allegro
@@ -219,8 +209,6 @@ libcuefile
 libreplaygain
 musepack-tools
 libnet
-glib-networking
-libsoup
 swfdec
 libsigc++
 speex
@@ -241,7 +229,7 @@ rtmpdump
 opencv
 frei0r
 libvdpau
-ffmpeg | DC1394=yes DIRAC=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes VDPAU=yes CELT=yes
+ffmpeg | DC1394=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes VDPAU=yes CELT=yes
 gst-ffmpeg
 libquicktime
 transcode | LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -307,6 +295,7 @@ cairomm
 pangomm
 atkmm
 gtkmm
+gtkmm3
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
