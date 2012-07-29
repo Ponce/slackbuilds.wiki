@@ -104,15 +104,14 @@ perl-Net-SMTP-SSL
 perl-Net-UPnP
 rarian
 tunctl
-pycurl
 urlgrabber
 gtk-vnc
 celt051
 spice-protocol
 spice
 spice-gtk | VALA=yes
-qemu-kvm | SPICE=yes
-libvirt | VIRTGROUP=users
+qemu
+libvirt
 virtinst
 gnome-python
 virt-manager
