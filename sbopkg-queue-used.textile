@@ -266,7 +266,7 @@ gst-python
 farsight2
 libgnomecanvas
 lighttpd
-ettercap-NG
+ettercap
 eina
 eet
 evas
