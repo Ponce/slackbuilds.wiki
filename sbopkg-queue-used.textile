@@ -1,9 +1,12 @@
+jdk
 dmenu
 libevent
 libev
 tmux
 yajl
+confuse
 i3
+i3status
 leafpad
 xarchiver | BEND_ME_OVER=kthxbai
 openbox
@@ -51,7 +54,6 @@ photo
 perl-html-tagset
 perl-html-parser
 perl-encode-locale
-perl-uri-escape
 perl-http-date
 perl-lwp-mediatypes
 perl-http-message
@@ -107,15 +109,15 @@ tunctl
 urlgrabber
 gtk-vnc
 celt051
+pyparsing
 spice-protocol
 spice
-spice-gtk | VALA=yes
+spice-gtk
 qemu
 libvirt
 virtinst
 gnome-python
 virt-manager
-gnomint
 aacgain
 mp3gain
 vorbisgain
@@ -134,7 +136,6 @@ cksfv
 testdisk
 smb4k
 ocaml
-icu4c
 lua
 tolua++
 cppunit
@@ -169,7 +170,7 @@ tor
 privoxy
 scons
 pyOpenSSL
-pysetuptools
+distribute
 Cython
 lxml
 facile
@@ -178,7 +179,6 @@ perl-File-Slurp
 help2man
 feedparser
 hping3
-nspr
 aften
 bchunk
 allegro
@@ -228,7 +228,10 @@ rtmpdump
 opencv
 frei0r
 libvdpau
-ffmpeg | DC1394=yes SCHROEDINGER=yes SPEEX=yes XVID=yes FAAC=yes LAME=yes X264=yes OPENCORE=yes VPX=yes RTMP=yes VDPAU=yes CELT=yes
+OpenAL
+gsm
+libass
+ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FREI0R=yes GSM=yes JP2=yes OPENAL=yes OPENCORE=yes OPENSSL=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VDPAU=yes VPX=yes XVID=yes
 gst-ffmpeg
 libquicktime
 transcode | LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -247,7 +250,6 @@ gtkglext
 lablgtk
 ladspa_sdk
 foremost
-OpenAL
 wxPython
 filezilla
 mkvtoolnix
@@ -271,10 +273,11 @@ eina
 eet
 evas
 ecore
-e_dbus
-efreet
+eio
 embryo
 edje
+efreet
+e_dbus
 enlightenment
 eyeD3
 fontforge
@@ -298,7 +301,7 @@ gtkmm3
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
-audacity | SOUNDTOUCH=yes TWOLAME=yes FFMPEG=yes
+audacity | SOUNDTOUCH=yes TWOLAME=yes
 avidemux
 freepats
 isomaster
@@ -377,7 +380,6 @@ abiword
 liblinebreak
 fbreader
 rekonq
-gsm
 gstreamermm
 subtitleeditor
 libunique
