@@ -1,6 +1,6 @@
 Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set `\o/`
 
-you can use it on current setting this two variables in /etc/sbopkg/sbopkg.conf
+you can use it on -current setting this two variables in /etc/sbopkg/sbopkg.conf
 
 `REPO_BRANCH=${REPO_BRANCH:-current}`
 
@@ -16,7 +16,7 @@ If you want to use it temporarly while having another default repository
 
 would do.
 
-the current branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
+the "current" branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
 
 `rm -fR /var/lib/sbopkg/SBo-git`
 
