@@ -7,7 +7,8 @@ you can use it on current setting this two variables in /etc/sbopkg/sbopkg.conf
 `REPO_NAME=${REPO_NAME:-SBo-git}`
 
 then run sbopkg with the '-r' (remote sync) flag.
-For temporary usage
+
+If you want to use it temporarly while having another default repository
 
 `sbopkg -V SBo-git/current -r`
 
