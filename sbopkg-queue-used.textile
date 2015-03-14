@@ -43,7 +43,6 @@ andromeda
 rss-guard
 qupzilla
 libgsasl
-photoqt
 perl-html-tagset
 perl-html-parser
 perl-encode-locale
@@ -416,4 +415,5 @@ SDL2
 stella
 webkitgtk3
 qt5
+photoqt
 xulrunner
