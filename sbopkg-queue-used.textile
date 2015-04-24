@@ -138,9 +138,6 @@ celt051
 pyparsing
 spice-protocol
 spice
-orc
-gstreamer1
-gst1-plugins-base
 spice-gtk
 device-tree-compiler
 qemu | LIBUSB=yes
@@ -200,7 +197,6 @@ wmweather
 tor
 privoxy
 scons
-pysetuptools
 pyOpenSSL
 Cython
 lxml
@@ -226,11 +222,9 @@ xvidcore
 zope.interface
 python-twisted
 mjpegtools
-a52dec
 libdv
 libdvbpsi
 libdvdcss
-libdvdnav
 libebml
 libmpeg2
 libcuefile
@@ -241,7 +235,6 @@ swfdec
 libsigc++
 speex
 libshout
-openjpeg
 libdc1394
 libavc1394
 libofa
@@ -251,13 +244,13 @@ mupen64plus
 schroedinger
 opencore-amr
 lame
-libvpx
 rtmpdump
 opencv
 frei0r
 OpenAL
 gsm
 libass
+openjpeg1
 ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FREI0R=yes GSM=yes JP2=yes OPENAL=yes OPENCORE=yes OPENSSL=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VDPAU=yes VPX=yes XVID=yes X265=yes
 gst-ffmpeg
 libquicktime
@@ -267,6 +260,7 @@ xosd
 id3lib
 id3v2
 imlib2
+libaudclient
 conky
 mygpoclient
 gpodder
@@ -327,18 +321,17 @@ gtkmm3
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
-audacity | FFMPEG=yes SOUNDTOUCH=yes TWOLAME=yes
+audacity
 avidemux
 freepats
 isomaster
 TiMidity++
 squid
 libwebp
-gst1-plugins-good
 gst1-plugins-ugly
 gst1-plugins-bad
 gst1-libav
-webkitgtk | MAKEFLAGS=-j1
+webkitgtk
 inkscape
 MySQL-python
 assaultcube
@@ -378,7 +371,6 @@ lbreakout2
 micropolis
 mednafen
 physfs
-neverball
 fluidsynth
 tinyxml
 libircclient
@@ -412,6 +404,8 @@ arora
 freerdp
 remmina
 SDL2
+SDL2_ttf
+neverball
 stella
 webkitgtk3
 qt5
