@@ -147,6 +147,7 @@ libvirt-glib
 ipaddr-py
 pygobject3
 vte3
+libosinfo
 virt-manager
 aacgain
 mp3gain
