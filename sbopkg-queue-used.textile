@@ -138,6 +138,9 @@ celt051
 pyparsing
 spice-protocol
 spice
+orc
+gstreamer1
+gst1-plugins-base
 spice-gtk
 device-tree-compiler
 qemu | LIBUSB=yes
@@ -236,6 +239,7 @@ swfdec
 libsigc++
 speex
 libshout
+openjpeg
 libdc1394
 libavc1394
 libofa
@@ -251,7 +255,6 @@ frei0r
 OpenAL
 gsm
 libass
-openjpeg1
 ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FREI0R=yes GSM=yes JP2=yes OPENAL=yes OPENCORE=yes OPENSSL=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VDPAU=yes VPX=yes XVID=yes X265=yes
 gst-ffmpeg
 libquicktime
@@ -261,7 +264,6 @@ xosd
 id3lib
 id3v2
 imlib2
-libaudclient
 conky
 mygpoclient
 gpodder
@@ -322,7 +324,7 @@ gtkmm3
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
-audacity
+audacity | FFMPEG=yes SOUNDTOUCH=yes TWOLAME=yes
 avidemux
 freepats
 isomaster
@@ -332,7 +334,7 @@ libwebp
 gst1-plugins-ugly
 gst1-plugins-bad
 gst1-libav
-webkitgtk
+webkitgtk | MAKEFLAGS=-j1
 inkscape
 MySQL-python
 assaultcube
@@ -372,9 +374,14 @@ lbreakout2
 micropolis
 mednafen
 physfs
+neverball
 fluidsynth
 tinyxml
 libircclient
+six
+python-dateutil
+python-gflags
+pytz
 protobuf
 pokerth
 scummvm
@@ -405,8 +412,6 @@ arora
 freerdp
 remmina
 SDL2
-SDL2_ttf
-neverball
 stella
 webkitgtk3
 qt5
