@@ -138,9 +138,6 @@ celt051
 pyparsing
 spice-protocol
 spice
-orc
-gstreamer1
-gst1-plugins-base
 spice-gtk
 device-tree-compiler
 qemu | LIBUSB=yes
