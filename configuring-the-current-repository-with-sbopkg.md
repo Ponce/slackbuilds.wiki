@@ -16,13 +16,14 @@ If you want to use it temporarly while having another default repository
 
 would do.
 
-the "current" branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems syncing, just
+the "current" branch gets deleted and re-created on every global merge, this can confuse git a little: so, if you find any problems on future syncs, just
 
 `rm -fR /var/lib/sbopkg/SBo-git`
 
 `sbopkg -r`
 
-The following part is obsoleted by above (but kept for historical reasons ;) )
+
+The following part is obsoleted by above (but kept for historical reasons ;) ): you shouldn't need anthing below this line!
 
 - - - -
 
