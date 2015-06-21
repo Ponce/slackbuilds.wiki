@@ -236,7 +236,7 @@ swfdec
 libsigc++
 speex
 libshout
-openjpeg
+openjpeg1
 libdc1394
 libavc1394
 libofa
@@ -252,15 +252,27 @@ frei0r
 OpenAL
 gsm
 libass
-ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FREI0R=yes GSM=yes JP2=yes OPENAL=yes OPENCORE=yes OPENSSL=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VDPAU=yes VPX=yes XVID=yes X265=yes
+libfdk-aac
+flite
+ladspa_sdk
+libilbc
+libmodplug
+opus
+libquvi-scripts
+libquvi
+quvi
+vid.stab
+zvbi
+ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FDK_AAC=yes FLITE=yes FREI0R=yes GSM=yes ILBC=yes JP2=yes LADSPA=yes LAME=yes MODPLUG=yes OPENAL=yes OPENCORE=yes OPENCV=yes OPENSSL=yes OPUS=yes QUVI=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VIDSTAB=yes VPX=yes XVID=yes X264=yes X265=yes ZVBI=yes
 gst-ffmpeg
 libquicktime
-transcode | LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
+transcode | LAME=yes LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
 dvdauthor 
 xosd
 id3lib
 id3v2
 imlib2
+libaudclient
 conky
 mygpoclient
 gpodder
@@ -272,7 +284,6 @@ gtkglext
 libgnomecanvas
 ocaml-findlib
 lablgtk
-ladspa_sdk
 foremost
 wxPython
 filezilla
@@ -321,7 +332,8 @@ gtkmm3
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
-audacity | FFMPEG=yes SOUNDTOUCH=yes TWOLAME=yes
+vamp-plugin-sdk
+audacity
 avidemux
 freepats
 isomaster
@@ -331,7 +343,7 @@ libwebp
 gst1-plugins-ugly
 gst1-plugins-bad
 gst1-libav
-webkitgtk | MAKEFLAGS=-j1
+webkitgtk
 inkscape
 MySQL-python
 assaultcube
@@ -371,6 +383,8 @@ lbreakout2
 micropolis
 mednafen
 physfs
+SDL2
+SDL2_ttf
 neverball
 fluidsynth
 tinyxml
@@ -393,6 +407,8 @@ kino
 ffmpegthumbnailer
 exif
 portmidi
+chromaprint
+rubberband
 mixxx
 mpgtx
 wxsvg
@@ -408,7 +424,6 @@ midori
 arora
 freerdp
 remmina
-SDL2
 stella
 webkitgtk3
 qt5
