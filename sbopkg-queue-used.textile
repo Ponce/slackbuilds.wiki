@@ -2,6 +2,7 @@ dmenu
 libev
 yajl
 confuse
+libxkbcommon
 i3
 i3status
 leafpad
@@ -43,6 +44,7 @@ andromeda
 rss-guard
 qupzilla
 libgsasl
+perl-Module-Build
 perl-html-tagset
 perl-html-parser
 perl-encode-locale
@@ -79,6 +81,7 @@ perl-Params-Validate
 perl-DateTime-Locale
 SDL_Pango
 SDL_gfx
+perl-Slurp-Tiny
 perl-tree-dagnode
 perl-Sub-Uplevel
 perl-test-warn
@@ -103,6 +106,7 @@ perl-Probe-Perl
 perl-IPC-Run3
 perl-Test-Script
 perl-File-Which
+perl-Archive-Extract
 perl-Alien-SDL
 perl-SDL
 perl-Locale-Maketext-Lexicon
@@ -137,6 +141,8 @@ usbredir
 celt051
 pyparsing
 spice-protocol
+six
+libcacard
 spice
 spice-gtk
 device-tree-compiler
@@ -145,9 +151,10 @@ libvirt
 libvirt-python
 libvirt-glib
 ipaddr-py
-pygobject3
 vte3
 libosinfo
+python-urllib3
+python-requests
 virt-manager
 aacgain
 mp3gain
@@ -158,7 +165,6 @@ libunicap
 gavl
 x264
 x265
-scons
 GeoIP
 numpy
 docutils
@@ -197,12 +203,10 @@ wmtop
 wmweather
 tor
 privoxy
-scons
 pyOpenSSL
 Cython
 lxml
 facile
-perl-File-Slurp
 feedparser
 hping3
 aften
@@ -277,7 +281,6 @@ conky
 mygpoclient
 gpodder
 grsync
-gsl
 gtkglarea
 pangox-compat
 gtkglext
@@ -286,7 +289,7 @@ ocaml-findlib
 lablgtk
 foremost
 wxPython
-filezilla
+filezilla-old
 mkvtoolnix
 DivFix++
 gpac | WX_SUPPORT=yes
@@ -350,7 +353,6 @@ assaultcube
 plib
 freealut
 kphotoalbum
-ggz-base-libs
 libtorrent
 libtorrent-rasterbar
 pyxdg
@@ -381,7 +383,6 @@ ltris
 loemu
 lbreakout2
 micropolis
-mednafen
 physfs
 SDL2
 SDL2_ttf
@@ -389,7 +390,6 @@ neverball
 fluidsynth
 tinyxml
 libircclient
-six
 python-dateutil
 python-gflags
 pytz
@@ -428,4 +428,3 @@ stella
 webkitgtk3
 qt5
 photoqt
-xulrunner
