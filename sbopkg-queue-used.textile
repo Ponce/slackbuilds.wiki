@@ -146,7 +146,7 @@ libcacard
 spice
 spice-gtk
 device-tree-compiler
-qemu | LIBUSB=yes
+qemu
 libvirt
 libvirt-python
 libvirt-glib
@@ -204,7 +204,6 @@ wmweather
 tor
 privoxy
 pyOpenSSL
-Cython
 lxml
 facile
 feedparser
@@ -237,10 +236,8 @@ libreplaygain
 musepack-tools
 libnet
 swfdec
-libsigc++
 speex
 libshout
-openjpeg1
 libdc1394
 libavc1394
 libofa
@@ -267,8 +264,8 @@ libquvi
 quvi
 vid.stab
 zvbi
-ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FDK_AAC=yes FLITE=yes FREI0R=yes GSM=yes ILBC=yes JP2=yes LADSPA=yes LAME=yes MODPLUG=yes OPENAL=yes OPENCORE=yes OPENCV=yes OPENSSL=yes OPUS=yes QUVI=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VIDSTAB=yes VPX=yes XVID=yes X264=yes X265=yes ZVBI=yes
-gst-ffmpeg
+ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FDK_AAC=yes FLITE=yes FREI0R=yes GSM=yes ILBC=yes LADSPA=yes LAME=yes MODPLUG=yes OPENAL=yes OPENCORE=yes OPENCV=yes OPENSSL=yes OPUS=yes QUVI=yes RTMP=yes SCHROEDINGER=yes SPEEX=yes VIDSTAB=yes XVID=yes X264=yes X265=yes ZVBI=yes
+gst0-ffmpeg
 libquicktime
 transcode | LAME=yes LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
 dvdauthor 
@@ -289,7 +286,6 @@ ocaml-findlib
 lablgtk
 foremost
 wxPython
-filezilla-old
 mkvtoolnix
 DivFix++
 gpac | WX_SUPPORT=yes
@@ -299,10 +295,10 @@ p7zip | GUI=yes
 gajim
 aMule
 cmus
-gst-plugins-bad
-gst-plugins-ugly
+gst0-plugins-bad
+gst0-plugins-ugly
 libnice
-gst-python
+gst0-python
 farsight2
 lighttpd
 ettercap
@@ -318,7 +314,6 @@ e_dbus
 enlightenment
 eyeD3
 fontforge
-glibmm
 mm-common
 libxml++
 gnokii
@@ -327,11 +322,7 @@ pcsc-lite
 tls
 transmission
 graphviz
-cairomm
-pangomm
-atkmm
 gtkmm
-gtkmm3
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
@@ -343,9 +334,9 @@ isomaster
 TiMidity++
 squid
 libwebp
-gst1-plugins-ugly
-gst1-plugins-bad
-gst1-libav
+gst-plugins-ugly
+gst-plugins-bad
+gst-libav
 webkitgtk
 inkscape
 MySQL-python
@@ -386,6 +377,7 @@ micropolis
 physfs
 SDL2
 SDL2_ttf
+SDL2_image
 neverball
 fluidsynth
 tinyxml
@@ -399,6 +391,7 @@ scummvm
 supertux
 trackballs
 quesoglc
+chromium-bsu
 warzone2100
 dvgrab
 mlt
