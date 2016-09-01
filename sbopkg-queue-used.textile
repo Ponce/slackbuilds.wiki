@@ -437,4 +437,4 @@ apsw
 Pygments
 qt5-webkit
 PyQt5
-calibre2
+calibre
