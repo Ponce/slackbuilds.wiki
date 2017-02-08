@@ -3,6 +3,7 @@ libev
 yajl
 confuse
 libxkbcommon
+xcb-util-xrm
 i3
 i3status
 leafpad
@@ -30,18 +31,15 @@ lxinput
 lxmusic
 lxdm
 libqxt
-qlipper
-qtermwidget
-qterminal
 juffed
 qxkb
 qstardict
-qastools
 ptbatterysystemtray
 screengrab
 qps
 andromeda
 libgsasl
+perl-PAR-Dist
 perl-Module-Build
 perl-html-tagset
 perl-html-parser
@@ -129,7 +127,7 @@ perl-DateTime-Format-ISO8601
 perl-Net-LibIDN
 Net-SSLeay
 perl-IO-Socket-SSL
-perl-Net-SMTP-SSL
+perl-libnet
 perl-Net-UPnP
 tunctl
 urlgrabber
@@ -150,9 +148,12 @@ libvirt-python
 libvirt-glib
 ipaddr-py
 vte3
+osinfo-db-tools
+osinfo-db
 libosinfo
 python-urllib3
 python-requests
+gnome-python2-gconf
 virt-manager
 aacgain
 mp3gain
@@ -176,7 +177,6 @@ cppunit
 podofo
 soundtouch
 scribus
-sshfs-fuse
 sylpheed
 portaudio
 trrntzip
@@ -201,9 +201,20 @@ wmtop
 wmweather
 tor
 privoxy
+idna
+ipaddress
+enum34
+pycparser
+cffi
+pyasn1
+cryptography
 pyOpenSSL
+pyasn1-modules
+characteristic
 BeautifulSoup4
+html5lib
 lxml
+cssselect
 facile
 feedparser
 hping3
@@ -287,12 +298,14 @@ libgnomecanvas
 ocaml-findlib
 lablgtk
 foremost
-wxPython
+wxGTK3
+libfilezilla
+filezilla
 DivFix++
 gpac | WX_SUPPORT=yes
 CImg
-wxcam
 p7zip
+python-nbxmpp
 gajim
 aMule
 cmus
@@ -346,6 +359,8 @@ kphotoalbum
 libtorrent
 libtorrent-rasterbar
 pyxdg
+ptyprocess
+pexpect
 catfish
 python-chardet
 MarkupSafe
@@ -378,6 +393,7 @@ physfs
 SDL2
 SDL2_ttf
 SDL2_image
+guvcview
 neverball
 fluidsynth
 tinyxml
@@ -413,13 +429,22 @@ fbreader
 rekonq
 gstreamermm
 subtitleeditor
+hyphen
+geoclue
+webkit2gtk
 midori
 arora
 freerdp
 remmina
 stella
 webkitgtk3
+libinput
 qt5 | PROPRIETARY_CODECS=yes
+qastools
+qlipper
+qtermwidget
+lxqt-build-tools
+qterminal
 mkvtoolnix | QTGUI=yes
 photoqt
 nomacs
