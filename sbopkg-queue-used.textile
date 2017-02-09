@@ -438,7 +438,6 @@ freerdp
 remmina
 stella
 webkitgtk3
-libinput
 qt5 | PROPRIETARY_CODECS=yes
 qastools
 qlipper
