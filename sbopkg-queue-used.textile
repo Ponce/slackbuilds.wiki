@@ -137,7 +137,6 @@ celt051
 pyparsing
 virglrenderer
 spice-protocol
-six
 libcacard
 spice
 spice-gtk
@@ -277,7 +276,6 @@ zvbi
 libwebp
 libgme
 snappy
-ffmpeg | ASS=yes CELT=yes DC1394=yes FAAC=yes FDK_AAC=yes FLITE=yes FREI0R=yes GME=yes GSM=yes ILBC=yes LADSPA=yes LAME=yes MODPLUG=yes OPENAL=yes OPENCORE=yes OPENCV=yes OPENSSL=yes OPUS=yes QUVI=yes RTMP=yes SCHROEDINGER=yes SNAPPY=yes SPEEX=yes VIDSTAB=yes WEBP=yes XVID=yes X264=yes X265=yes ZVBI=yes
 gst0-ffmpeg
 libquicktime
 transcode | LAME=yes LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -340,6 +338,12 @@ libglademm
 gsmartcontrol
 clamav | COUNTRY=it
 vamp-plugin-sdk
+serd
+sord
+lv2
+suil
+sratom
+lilv
 audacity
 avidemux
 freepats
@@ -348,7 +352,6 @@ TiMidity++
 squid
 gst-plugins-ugly
 gst-plugins-bad
-gst-libav
 webkitgtk
 inkscape
 MySQL-python
@@ -390,9 +393,6 @@ loemu
 lbreakout2
 micropolis
 physfs
-SDL2
-SDL2_ttf
-SDL2_image
 guvcview
 neverball
 fluidsynth
@@ -412,7 +412,6 @@ warzone2100
 dvgrab
 mlt
 kdenlive
-kino
 ffmpegthumbnailer
 exif
 portmidi
@@ -462,3 +461,9 @@ Pygments
 qt5-webkit
 PyQt5
 calibre
+uriparser
+kelbt
+colm
+ragel
+pepperflash-plugin
+freshplayerplugin
