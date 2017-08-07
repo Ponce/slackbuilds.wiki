@@ -15,6 +15,7 @@ lxappearance
 lxappearance-obconf
 lxde-common
 lxrandr
+vte2
 lxterminal
 libfm-extra
 menu-cache
@@ -31,12 +32,9 @@ lxinput
 lxmusic
 lxdm
 libqxt
-juffed
-qxkb
 qstardict
 ptbatterysystemtray
 screengrab
-qps
 andromeda
 libgsasl
 perl-PAR-Dist
@@ -77,7 +75,7 @@ perl-Params-Validate
 perl-DateTime-Locale
 SDL_Pango
 SDL_gfx
-perl-Slurp-Tiny
+perl-File-Slurp-Tiny
 perl-tree-dagnode
 perl-Sub-Uplevel
 perl-test-warn
@@ -146,11 +144,13 @@ libvirt
 libvirt-python
 libvirt-glib
 ipaddr-py
-vte3
 osinfo-db-tools
 osinfo-db
 libosinfo
 python-urllib3
+python-chardet
+python-certifi
+idna
 python-requests
 gnome-python2-gconf
 virt-manager
@@ -200,7 +200,6 @@ wmtop
 wmweather
 tor
 privoxy
-idna
 ipaddress
 enum34
 pycparser
@@ -211,6 +210,7 @@ pyOpenSSL
 pyasn1-modules
 characteristic
 BeautifulSoup4
+python-webencodings
 html5lib
 lxml
 cssselect
@@ -232,6 +232,13 @@ faac
 faad2
 libdca
 xvidcore
+attrs
+setuptools-scm
+mistune
+python-m2r
+Automat
+incremental
+constantly
 zope.interface
 python-twisted
 mjpegtools
@@ -255,7 +262,6 @@ libmms
 mupen64plus
 schroedinger
 opencore-amr
-lame
 rtmpdump
 opencv
 frei0r
@@ -265,6 +271,9 @@ libass
 libfdk-aac
 flite
 ladspa_sdk
+vamp-plugin-sdk
+rubberband
+chromaprint
 libilbc
 libmodplug
 opus
@@ -273,9 +282,14 @@ libquvi
 quvi
 vid.stab
 zvbi
-libwebp
 libgme
 snappy
+libbs2b
+libebur128
+leptonica
+tesseract
+hdf5
+netcdf
 gst0-ffmpeg
 libquicktime
 transcode | LAME=yes LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
@@ -314,15 +328,9 @@ gst0-python
 farsight2
 lighttpd
 ettercap
-eina
-eet
-evas
-ecore
-eio
-embryo
-edje
-efreet
-e_dbus
+luajit
+efl
+bullet
 enlightenment
 eyeD3
 fontforge
@@ -337,7 +345,6 @@ graphviz
 libglademm
 gsmartcontrol
 clamav | COUNTRY=it
-vamp-plugin-sdk
 serd
 sord
 lv2
@@ -364,12 +371,11 @@ libtorrent-rasterbar
 pyxdg
 ptyprocess
 pexpect
+python-distutils-extra
 catfish
-python-chardet
 MarkupSafe
 Mako
 deluge
-pdftk
 dosbox
 vice
 brutalchess
@@ -385,7 +391,6 @@ libglpng
 ftgl
 zziplib
 agg
-desmume
 hatari
 hatari_tos_roms
 ltris
@@ -415,8 +420,6 @@ kdenlive
 ffmpegthumbnailer
 exif
 portmidi
-chromaprint
-rubberband
 mixxx
 mpgtx
 wxsvg
@@ -438,6 +441,9 @@ remmina
 stella
 webkitgtk3
 qt5 | PROPRIETARY_CODECS=yes
+decklink-sdk
+qxkb
+qps
 qastools
 qlipper
 qtermwidget
@@ -460,6 +466,8 @@ apsw
 Pygments
 qt5-webkit
 PyQt5
+regex
+msgpack-python
 calibre
 uriparser
 kelbt
@@ -467,3 +475,13 @@ colm
 ragel
 pepperflash-plugin
 freshplayerplugin
+libminizip
+live555
+vcdimager
+libsidplay2
+projectM
+libkate
+libtar
+libupnp
+vlc
+mpv
