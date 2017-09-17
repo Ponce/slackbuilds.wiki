@@ -1,6 +1,6 @@
 Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set `\o/`
 
-you can use it on -current setting this two variables in /etc/sbopkg/sbopkg.conf
+you can use it on -current setting these two variables in /etc/sbopkg/sbopkg.conf
 
 `REPO_BRANCH=${REPO_BRANCH:-current}`
 
