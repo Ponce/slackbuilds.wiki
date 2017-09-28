@@ -43,4 +43,4 @@ For temporary usage
 
 would do.
 
-(tnx to 55020 for the [setup instructions](http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079) and to slakmagik for the cli hints )
+(tnx to @idlemoor for the [setup instructions](http://www.linuxquestions.org/questions/slackware-14/sbo-git-slackbuilds-org-on-git-with-patches-for-current-794521/#post3910079) and to slakmagik for the cli hints )
