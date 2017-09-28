@@ -1,4 +1,4 @@
-Thanks to slakmagik, since march 2011, this git repository is included in the default sbopkg set `\o/`
+Thanks to slakmagik, since march 2011, this git repository is included in the default [sbopkg](http://www.sbopkg.org) set `\o/`
 
 you can use it on -current setting these two variables in /etc/sbopkg/sbopkg.conf
 
@@ -27,7 +27,7 @@ The following part is obsoleted by above (but kept for historical reasons ;) ): 
 
 - - - -
 
-you can use the "current" branch of this repository in [sbopkg](http://www.sbopkg.org) by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
+you can use the "current" branch of this repository in sbopkg by creating a file at /etc/sbopkg/repos.d/30-SBo-git.repo containing the following text (_custom is the package tag):
 
 `# Repo Branch Description Tag Tool Link CheckGPG`
 
