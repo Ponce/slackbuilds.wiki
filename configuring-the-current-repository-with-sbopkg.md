@@ -16,6 +16,7 @@ If you want to use it temporarly while having another default repository
 
 would do.
 
+# READ BELOW!
 the "current" branch gets deleted and re-created on every global merge, rebasing the modifications on the newer master, and this can confuse git a little so, for every new sync don't just launch "sbopkg -r" but
 
 `rm -fR /var/lib/sbopkg/SBo-git`
