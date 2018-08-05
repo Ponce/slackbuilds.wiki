@@ -4,8 +4,6 @@ yajl
 confuse
 libxkbcommon
 xcb-util-xrm
-i3
-i3status
 leafpad
 file-roller
 openbox
@@ -53,14 +51,17 @@ perl-http-negotiate
 perl-net-http
 perl-www-robotrules
 libwww-perl
+perl-Tie-Simple
 perl-Archive-Zip
+perl-Path-Tiny
 perl-XML-XPath
 perl-Image-Size
 perl-Exporter-Tiny
+perl-List-MoreUtils-XS
 perl-List-MoreUtils
 perl-Class-Factory-Util
 perl-Class-Singleton
-perl-Task-Weaken
+perl-Task-Weaken | PERL_USE_UNSAFE_INC=1
 perl-Test-Requires
 perl-Test-Pod
 perl-Devel-Symdump
@@ -90,14 +91,12 @@ perl-Devel-StackTrace
 perl-Class-Data-Inheritable
 perl-Exception-Class
 perl-Test-Most
-perl-Tie-Simple
-perl-Archive-Zip
 perl-Text-Patch
 perl-Class-Inspector
 perl-File-ShareDir
 perl-Probe-Perl
 perl-IPC-Run3
-perl-Test-Script
+perl-Test-Script | PERL_USE_UNSAFE_INC=1
 perl-File-Which
 perl-Archive-Extract
 perl-Alien-SDL
@@ -111,28 +110,39 @@ perl-Sub-Install
 perl-Data-OptList
 perl-Sub-Exporter
 perl-Dist-CheckConflicts
-perl-Package-DeprecationManager
+perl-Sub-Name
+perl-Test-Warnings
 perl-Package-Stash-XS
 perl-Package-Stash
+perl-Package-DeprecationManager
 perl-Class-Load
 perl-DateTime-TimeZone
 perl-Math-Round
-perl-Test-Warnings
 perl-DateTime
+perl-JSON
+perl-ExtUtils-Helpers
+perl-ExtUtils-Config
+perl-ExtUtils-InstallPaths
+perl-Module-Build-Tiny
 perl-DateTime-Format-Strptime
 perl-DateTime-Format-Builder
 perl-DateTime-Format-ISO8601
 perl-Net-LibIDN
 Net-SSLeay
 perl-IO-Socket-SSL
-perl-libnet
 perl-Net-UPnP
+perl-common-sense
+perl-Types-Serialiser
+perl-Canary-Stability
+perl-JSON-XS
+perl-AnyEvent
+i3
+i3status
 tunctl
 urlgrabber
 gtk-vnc
 usbredir
 celt051
-pyparsing
 virglrenderer
 spice-protocol
 libcacard
@@ -147,11 +157,6 @@ ipaddr-py
 osinfo-db-tools
 osinfo-db
 libosinfo
-python-urllib3
-python-chardet
-python-certifi
-idna
-python-requests
 gnome-python2-gconf
 virt-manager
 aacgain
@@ -165,7 +170,6 @@ x264
 x265
 GeoIP
 numpy
-docutils
 bzr
 cksfv
 testdisk
@@ -252,7 +256,6 @@ libreplaygain
 musepack-tools
 libnet
 swfdec
-speex
 libshout
 libdc1394
 libavc1394
@@ -269,6 +272,7 @@ OpenAL
 gsm
 libass
 libfdk-aac
+texi2html
 flite
 ladspa_sdk
 vamp-plugin-sdk
@@ -276,7 +280,6 @@ rubberband
 chromaprint
 libilbc
 libmodplug
-opus
 libquvi-scripts
 libquvi
 quvi
@@ -295,7 +298,6 @@ libquicktime
 transcode | LAME=yes LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
 dvdauthor 
 xosd
-id3lib
 id3v2
 imlib2
 libaudclient
@@ -306,6 +308,7 @@ grsync
 gtkglarea
 pangox-compat
 gtkglext
+libart-lgpl
 libgnomecanvas
 ocaml-findlib
 lablgtk
@@ -329,8 +332,8 @@ farsight2
 lighttpd
 ettercap
 luajit
-efl
 bullet
+efl
 enlightenment
 eyeD3
 fontforge
@@ -374,10 +377,9 @@ pexpect
 python-distutils-extra
 catfish
 MarkupSafe
-Mako
 deluge
 dosbox
-vice
+vice | FFMPEG=yes
 brutalchess
 maelstrom
 frozen-bubble
@@ -400,12 +402,12 @@ micropolis
 physfs
 guvcview
 neverball
-fluidsynth
 tinyxml
 libircclient
 python-dateutil
 python-gflags
 pytz
+google-apputils
 protobuf
 pokerth
 scummvm
@@ -433,7 +435,10 @@ gstreamermm
 subtitleeditor
 hyphen
 geoclue
-webkit2gtk
+geoclue2 | AVAHI=no
+brotli
+woff2
+webkit2gtk | MAKEFLAGS=-j8
 midori
 arora
 freerdp
@@ -446,11 +451,22 @@ qxkb
 qps
 qastools
 qlipper
-qtermwidget
 lxqt-build-tools
+qtermwidget
 qterminal
+cmark
 mkvtoolnix | QTGUI=yes
+sphinxcontrib-websupport
+snowballstemmer
+Pygments
+Jinja2
+imagesize
+babel
+alabaster
+Sphinx
+extra-cmake-modules
 photoqt
+lcov
 nomacs
 qupzilla
 rss-guard
@@ -468,6 +484,7 @@ qt5-webkit
 PyQt5
 regex
 msgpack-python
+html5-parser
 calibre
 uriparser
 kelbt
@@ -485,3 +502,19 @@ libtar
 libupnp
 vlc
 mpv
+qrencode
+unarr
+poppler-qt5
+yacreader
+qmltermwidget
+cool-retro-term
+httplib2
+libopenshot-audio
+unittest-cpp
+zeromq
+pyudev
+python-evdev
+libopenshot
+python3-pyzmq
+python3-PyQt5
+openshot
