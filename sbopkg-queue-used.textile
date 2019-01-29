@@ -20,7 +20,6 @@ menu-cache
 lxmenu-data
 lxlauncher
 lxtask
-vala
 libunique
 lxsession
 libfm
@@ -149,6 +148,7 @@ libcacard
 spice
 spice-gtk
 device-tree-compiler
+libseccomp
 qemu
 libvirt
 libvirt-python
@@ -159,6 +159,7 @@ osinfo-db
 libosinfo
 gnome-python2-gconf
 virt-manager
+nv-codec-headers
 aacgain
 mp3gain
 vorbisgain
@@ -379,6 +380,7 @@ catfish
 MarkupSafe
 deluge
 dosbox
+xa
 vice | FFMPEG=yes
 brutalchess
 maelstrom
@@ -392,7 +394,6 @@ bzflag
 libglpng
 ftgl
 zziplib
-agg
 hatari
 hatari_tos_roms
 ltris
@@ -415,7 +416,6 @@ supertux
 trackballs
 quesoglc
 chromium-bsu
-warzone2100
 dvgrab
 mlt
 kdenlive
@@ -439,6 +439,7 @@ geoclue2 | AVAHI=no
 brotli
 woff2
 webkit2gtk | MAKEFLAGS=-j8
+libpeas
 midori
 arora
 freerdp
@@ -446,6 +447,7 @@ remmina
 stella
 webkitgtk3
 qt5 | PROPRIETARY_CODECS=yes
+warzone2100
 decklink-sdk
 qxkb
 qps
@@ -467,8 +469,9 @@ Sphinx
 extra-cmake-modules
 photoqt
 lcov
+quazip-qt5
 nomacs
-qupzilla
+falkon
 rss-guard
 wireshark
 pycrypto
@@ -485,6 +488,8 @@ PyQt5
 regex
 msgpack-python
 html5-parser
+unrardll
+dukpy
 calibre
 uriparser
 kelbt
@@ -501,7 +506,6 @@ libkate
 libtar
 libupnp
 vlc
-mpv
 qrencode
 unarr
 poppler-qt5
@@ -518,3 +522,5 @@ libopenshot
 python3-pyzmq
 python3-PyQt5
 openshot
+ffmpeg4 | ASS=yes CELT=yes DC1394=yes AAC=yes DECKLINK=yes FDK_AAC=yes FLITE=yes FREI0R=yes GME=yes IEC61883=yes ILBC=yes LADSPA=yes LAME=yes MODPLUG=yes NVENC=yes OPENAL=yes OPENCORE=yes OPENSSL=yes OPUS=yes RTMP=yes RUBBERBAND=yes SNAPPY=yes SPEEX=yes TESSERACT=yes TWOLAME=yes VIDSTAB=yes XVID=yes X264=yes X265=yes ZVBI=yes
+mpv
