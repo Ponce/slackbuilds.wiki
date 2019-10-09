@@ -127,8 +127,6 @@ perl-DateTime-Format-Strptime
 perl-DateTime-Format-Builder
 perl-DateTime-Format-ISO8601
 perl-Net-LibIDN
-Net-SSLeay
-perl-IO-Socket-SSL
 perl-Net-UPnP
 perl-common-sense
 perl-Types-Serialiser
@@ -137,13 +135,12 @@ perl-JSON-XS
 perl-AnyEvent
 i3
 i3status
-tunctl
-urlgrabber
 gtk-vnc
 usbredir
 celt051
 virglrenderer
 spice-protocol
+pcsc-lite
 libcacard
 spice
 spice-gtk
@@ -153,11 +150,11 @@ qemu
 libvirt
 libvirt-python
 libvirt-glib
-ipaddr-py
 osinfo-db-tools
 osinfo-db
 libosinfo
-gnome-python2-gconf
+glade
+gtksourceview3
 virt-manager
 nv-codec-headers
 aacgain
@@ -194,7 +191,6 @@ xerces-c
 wmCalClock
 wmMoonClock
 wmSun
-wmakerconf
 wmdrawer
 wminfo
 wmmixer
@@ -267,7 +263,7 @@ mupen64plus
 schroedinger
 opencore-amr
 rtmpdump
-opencv
+opencv | CVQT5=no
 frei0r
 OpenAL
 gsm
@@ -342,7 +338,6 @@ mm-common
 libxml++
 gnokii
 zenity
-pcsc-lite
 tls
 transmission
 graphviz
@@ -356,7 +351,6 @@ suil
 sratom
 lilv
 audacity
-avidemux
 freepats
 isomaster
 TiMidity++
@@ -364,6 +358,9 @@ squid
 gst-plugins-ugly
 gst-plugins-bad
 webkitgtk
+double-conversion
+gdl
+potrace
 inkscape
 MySQL-python
 assaultcube
@@ -372,7 +369,6 @@ freealut
 kphotoalbum
 libtorrent
 libtorrent-rasterbar
-pyxdg
 ptyprocess
 pexpect
 python-distutils-extra
@@ -407,7 +403,7 @@ tinyxml
 libircclient
 python-dateutil
 python-gflags
-pytz
+pytz | PYTHON3=yes
 google-apputils
 protobuf
 pokerth
@@ -422,7 +418,6 @@ kdenlive
 ffmpegthumbnailer
 exif
 portmidi
-mixxx
 mpgtx
 wxsvg
 dvdstyler
@@ -432,6 +427,7 @@ libunibreak
 fbreader
 rekonq
 gstreamermm
+enchant2
 subtitleeditor
 hyphen
 geoclue
@@ -447,7 +443,9 @@ remmina
 stella
 webkitgtk3
 qt5 | PROPRIETARY_CODECS=yes
+mixxx
 warzone2100
+avidemux
 decklink-sdk
 qxkb
 qps
@@ -458,13 +456,20 @@ qtermwidget
 qterminal
 cmark
 mkvtoolnix | QTGUI=yes
-sphinxcontrib-websupport
+sphinxcontrib-serializinghtml
+sphinxcontrib-qthelp
+sphinxcontrib-jsmath
+sphinxcontrib-htmlhelp
+sphinxcontrib-devhelp
+sphinxcontrib-applehelp
 snowballstemmer
 Pygments
+python3-packaging
 Jinja2
+python3-babel
 imagesize
-babel
 alabaster
+python3-attrs
 Sphinx
 extra-cmake-modules
 photoqt
@@ -482,8 +487,8 @@ mechanize
 dnspython
 cssutils
 apsw
-Pygments
 qt5-webkit
+python2-sip
 PyQt5
 regex
 msgpack-python
@@ -520,7 +525,7 @@ pyudev
 python-evdev
 libopenshot
 python3-pyzmq
+python3-sip
 python3-PyQt5
 openshot
-ffmpeg4 | ASS=yes CELT=yes DC1394=yes AAC=yes DECKLINK=yes FDK_AAC=yes FLITE=yes FREI0R=yes GME=yes IEC61883=yes ILBC=yes LADSPA=yes LAME=yes MODPLUG=yes NVENC=yes OPENAL=yes OPENCORE=yes OPENSSL=yes OPUS=yes RTMP=yes RUBBERBAND=yes SNAPPY=yes SPEEX=yes TESSERACT=yes TWOLAME=yes VIDSTAB=yes XVID=yes X264=yes X265=yes ZVBI=yes
 mpv
