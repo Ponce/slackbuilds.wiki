@@ -13,7 +13,7 @@ if you just want to see the modified code for interested packages (some are opti
 
 note that I remove from the repository whatever gets added to Slackware current (also under a different name - for example six as python-six) but I don't remove it from the REQUIRES line of the *.info files: this may confuse your third-party semi-automated tool because it won't find packages listed as dependencies but it actually, like you, should just ignore them.
 
-[this](http://wiki.github.com/Ponce/slackbuilds/sbopkg-queue-used) is the sbopkg queue i use for building my packages (follow [these hints](http://wiki.github.com/Ponce/slackbuilds/configuring-the-current-repository-with-sbopkg) to setup this repository in sbopkg).
+[this](/Ponce/slackbuilds/wiki/sbopkg-queue-used) is the sbopkg queue i use for building my packages (follow [these hints](/Ponce/slackbuilds/wiki/configuring-the-current-repository-with-sbopkg) to setup this repository in sbopkg).
 
 I'll gladly accept contributions: remember you can fork the slackbuilds.org git repository yourself (you can use this master, I'll try to keep it in sync) if you like to have your private branches ;)
 
