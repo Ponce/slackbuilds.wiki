@@ -11,7 +11,7 @@ here are unofficial mods to their slackbuilds to run on slackware-current with [
 
 if you just want to see the modified code for interested packages (some are optional updates) just select the branch from main menu (or from [branch list](http://github.com/Ponce/slackbuilds/branches)) and then click on the commits ids on the right to visualize the patches (another interface that uses cgit [is available](http://cgit.ponce.cc/slackbuilds/refs/heads)).
 
-note that I remove from the repository whatever gets added to Slackware current (also under a different name - for example six as python-six) but I don't remove it from the REQUIRES line of the *.info files: this may confuse your third-party semi-automated tool because it won't find packages listed as dependencies but it actually, like you, should just ignore them.
+note that I remove from the repository whatever gets added to Slackware current (also under a different name - for example six as python-six) but I don't remove it from the REQUIRES line of the *.info files: this may confuse your third-party semi-automated tool because it won't find packages listed as dependencies but it actually, like you, should just ignore them as they should already be present in your Slackware current full installation (the only platform supported by this repository).
 
 [this](/Ponce/slackbuilds/wiki/sbopkg-queue-used) is the sbopkg queue i use for building my packages (follow [these hints](/Ponce/slackbuilds/wiki/configuring-the-current-repository-with-sbopkg) to setup this repository in sbopkg).
 
