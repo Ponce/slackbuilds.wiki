@@ -2,7 +2,6 @@ dmenu
 libev
 yajl
 confuse
-libxkbcommon
 xcb-util-xrm
 leafpad
 file-roller
@@ -179,10 +178,10 @@ podofo
 soundtouch
 scribus
 sylpheed
-portaudio
+portaudio | MAKEFLAGS=-j1
 trrntzip
 celt
-jack-audio-connection-kit
+jack
 twolame
 unrar
 wvstreams
@@ -194,6 +193,7 @@ wmSun
 wmdrawer
 wminfo
 wmmixer
+libdockapp
 wmmon
 wmnet
 wmsm.app
@@ -202,7 +202,6 @@ wmweather
 tor
 privoxy
 ipaddress
-enum34
 pycparser
 cffi
 pyasn1
@@ -265,7 +264,6 @@ opencore-amr
 rtmpdump
 opencv | CVQT5=no
 frei0r
-OpenAL
 gsm
 libass
 libfdk-aac
@@ -338,7 +336,7 @@ mm-common
 libxml++
 gnokii
 zenity
-tls
+tcl-tls
 transmission
 graphviz
 libglademm
@@ -357,10 +355,11 @@ TiMidity++
 squid
 gst-plugins-ugly
 gst-plugins-bad
-webkitgtk
 double-conversion
 gdl
 potrace
+GraphicsMagick
+dos2unix
 inkscape
 MySQL-python
 assaultcube
@@ -409,13 +408,13 @@ protobuf
 pokerth
 scummvm
 supertux
+guile2.2
 trackballs
 quesoglc
 chromium-bsu
 dvgrab
 mlt
 kdenlive
-ffmpegthumbnailer
 exif
 portmidi
 mpgtx
@@ -429,24 +428,22 @@ rekonq
 gstreamermm
 enchant2
 subtitleeditor
-hyphen
 geoclue
 geoclue2 | AVAHI=no
-brotli
-woff2
-webkit2gtk | MAKEFLAGS=-j8
 libpeas
+bubblewrap
+xdg-dbus-proxy
+libwpe
+wpebackend-fdo
+webkit2gtk
 midori
 arora
 freerdp
 remmina
 stella
-webkitgtk3
-qt5 | PROPRIETARY_CODECS=yes
 mixxx
 warzone2100
 avidemux
-decklink-sdk
 qxkb
 qps
 qastools
@@ -463,8 +460,6 @@ sphinxcontrib-htmlhelp
 sphinxcontrib-devhelp
 sphinxcontrib-applehelp
 snowballstemmer
-Pygments
-python3-packaging
 Jinja2
 python3-babel
 imagesize
@@ -485,11 +480,8 @@ optipng
 netifaces
 mechanize
 dnspython
-cssutils
+css-parser
 apsw
-qt5-webkit
-python2-sip
-PyQt5
 regex
 msgpack-python
 html5-parser
@@ -525,7 +517,6 @@ pyudev
 python-evdev
 libopenshot
 python3-pyzmq
-python3-sip
-python3-PyQt5
 openshot
+libplacebo
 mpv
