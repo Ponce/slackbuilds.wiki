@@ -6,7 +6,7 @@ here are unofficial mods to their slackbuilds to run on slackware-current with [
 
 - master branch will follow slackbuilds.org repository;
 - on every update of the original master branch, I'll rebase the other branches (you can see them in "branches") on it;
-- the "current" branch will be deleted and modified build scripts in the various branches will be merged in a newly created "current" one with a single commit;
+- the "current" branch will be deleted and the modified build scripts in the various branches will be merged in a newly created "current" one with a single commit;
 - current-with-date tags will be used to indicate a release that can be synced or downloaded as tarball.
 
 if you just want to see the modified code for interested packages (some are optional updates) just select the branch from main menu (or from [branch list](http://github.com/Ponce/slackbuilds/branches)) and then click on the commits ids on the right to visualize the patches (another interface that uses cgit [is available](http://cgit.ponce.cc/slackbuilds/refs/heads)).
