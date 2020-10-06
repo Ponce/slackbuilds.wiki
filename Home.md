@@ -15,7 +15,7 @@ note that I remove from the repository whatever gets added to Slackware current 
 
 [this](/Ponce/slackbuilds/wiki/sbopkg-queue-used) is the sbopkg queue i use for building my packages (follow [these hints](/Ponce/slackbuilds/wiki/configuring-the-current-repository-with-sbopkg) to setup this repository in sbopkg).
 
-I'll gladly accept contributions: remember you can fork the slackbuilds.org git repository yourself (you can use this master, I'll try to keep it in sync) if you like to have your private branches ;)
+I'll gladly accept contributions (but not broken downloads/updates, if they don't fix current-specific errors: those should be proposed to the SlackBuilds' maintainers): remember you can fork the slackbuilds.org git repository yourself (you can use this master, I'll try to keep it in sync) if you like to have your private branches ;)
 
 enjoy :)
 
