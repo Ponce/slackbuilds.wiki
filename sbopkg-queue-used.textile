@@ -6,6 +6,7 @@ xcb-util-xrm
 leafpad
 file-roller
 openbox
+perl-Pod-Parser
 xmms2
 gpicview
 lxappearance
@@ -23,15 +24,15 @@ libunique
 lxsession
 libfm
 pcmanfm
+keybinder
 lxpanel
 lxinput
 lxmusic
 lxdm
-libqxt
+lxqt-build-tools
+libqtxdg
 qstardict
-ptbatterysystemtray
 screengrab
-andromeda
 libgsasl
 perl-PAR-Dist
 perl-Module-Build
@@ -51,7 +52,6 @@ perl-www-robotrules
 libwww-perl
 perl-Tie-Simple
 perl-Archive-Zip
-perl-Path-Tiny
 perl-XML-XPath
 perl-Image-Size
 perl-Exporter-Tiny
@@ -63,10 +63,10 @@ perl-Task-Weaken | PERL_USE_UNSAFE_INC=1
 perl-Test-Requires
 perl-Test-Pod
 perl-Devel-Symdump
+perl-Pod-Parser
 perl-Pod-Coverage
 perl-Test-Pod-Coverage
 perl-Params-Classify
-perl-Module-Runtime
 perl-Try-Tiny
 perl-Test-Fatal
 perl-Module-Implementation
@@ -152,8 +152,6 @@ libvirt-glib
 osinfo-db-tools
 osinfo-db
 libosinfo
-glade
-gtksourceview3
 virt-manager
 nv-codec-headers
 aacgain
@@ -176,6 +174,11 @@ tolua++
 cppunit
 podofo
 soundtouch
+libcdr
+libpagemaker
+libmspub
+libqxp
+libzmf
 scribus
 sylpheed
 portaudio | MAKEFLAGS=-j1
@@ -209,6 +212,9 @@ cryptography
 pyOpenSSL
 pyasn1-modules
 characteristic
+setuptools-scm
+functools-lru-cache
+python-soupsieve
 BeautifulSoup4
 python-webencodings
 html5lib
@@ -222,7 +228,6 @@ bchunk
 allegro
 libmspack
 cabextract
-cryptopp
 ctorrent
 darkstat
 dia
@@ -233,7 +238,6 @@ faad2
 libdca
 xvidcore
 attrs
-setuptools-scm
 mistune
 python-m2r
 Automat
@@ -262,8 +266,6 @@ mupen64plus
 schroedinger
 opencore-amr
 rtmpdump
-opencv | CVQT5=no
-frei0r
 gsm
 libass
 libfdk-aac
@@ -278,7 +280,6 @@ libmodplug
 libquvi-scripts
 libquvi
 quvi
-vid.stab
 zvbi
 libgme
 snappy
@@ -291,7 +292,6 @@ netcdf
 gst0-ffmpeg
 libquicktime
 transcode | LAME=yes LIBMPEG2=yes LIBV4L=yes A52DEC=yes FAAC=yes LIBDV=yes MJPEGTOOLS=yes QUICKTIME=yes X264=yes XVID=yes
-dvdauthor 
 xosd
 id3v2
 imlib2
@@ -321,7 +321,6 @@ aMule
 cmus
 gst0-plugins-bad
 gst0-plugins-ugly
-libnice
 gst0-python
 farsight2
 lighttpd
@@ -353,6 +352,7 @@ freepats
 isomaster
 TiMidity++
 squid
+aom
 gst-plugins-ugly
 gst-plugins-bad
 double-conversion
@@ -370,9 +370,10 @@ libtorrent
 libtorrent-rasterbar
 ptyprocess
 pexpect
-python-distutils-extra
+python-distutils-extra | PYTHON3=yes
 catfish
 MarkupSafe
+wheel
 deluge
 dosbox
 xa
@@ -413,8 +414,6 @@ trackballs
 quesoglc
 chromium-bsu
 dvgrab
-mlt
-kdenlive
 exif
 portmidi
 mpgtx
@@ -424,7 +423,6 @@ wv
 abiword
 libunibreak
 fbreader
-rekonq
 gstreamermm
 enchant2
 subtitleeditor
@@ -435,9 +433,8 @@ bubblewrap
 xdg-dbus-proxy
 libwpe
 wpebackend-fdo
-webkit2gtk
+webkit2gtk | MAKEFLAGS=-j4
 midori
-arora
 freerdp
 remmina
 stella
@@ -448,7 +445,6 @@ qxkb
 qps
 qastools
 qlipper
-lxqt-build-tools
 qtermwidget
 qterminal
 cmark
@@ -466,12 +462,9 @@ imagesize
 alabaster
 python3-attrs
 Sphinx
-extra-cmake-modules
 photoqt
 lcov
-quazip-qt5
 nomacs
-falkon
 rss-guard
 wireshark
 pycrypto
@@ -503,9 +496,7 @@ libkate
 libtar
 libupnp
 vlc
-qrencode
 unarr
-poppler-qt5
 yacreader
 qmltermwidget
 cool-retro-term
